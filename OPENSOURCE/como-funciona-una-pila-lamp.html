@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cómo Funciona una Pila LAMP</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+            color: #333;
+        }
+
+        header {
+            background-color: #009688;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        header h1 {
+            font-family: 'Courier New', monospace;
+            font-size: 36px;
+            margin: 0;
+            text-transform: uppercase;
+            color: #ff0000;
+        }
+
+        .container {
+            font-family: 'Courier New', monospace;
+            color: #c60a0a;
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: #fff;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-radius: 8px;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 20px auto;
+            border: 2px solid #009688;
+            border-radius: 8px;
+        }
+
+        .btn-container {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #009688;
+            color: #fff;
+            text-decoration: none;
+            margin-right: 10px;
+            border-radius: 4px;
+            transition: background-color 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #005b4f;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cómo Funciona una Pila LAMP</h1>
+    </header>
+    <div class="container">
+        <p>Una visión de alto nivel del orden de ejecución de la pila LAMP muestra cómo interactúan los elementos. El proceso se inicia cuando el servidor web de Apache recibe solicitudes de páginas web desde el navegador de un usuario. Si la solicitud es de un archivo PHP, Apache pasa la solicitud a PHP, que carga el archivo y ejecuta el código contenido en él. PHP también se comunica con MySQL para captar los datos a los que se hace referencia en el código.</p>
+        
+        <p>PHP utiliza después el código en el archivo y los datos de la base de datos para crear el HTML que requieren los navegadores para mostrar páginas web. La pila LAMP es eficaz en el manejo no solo de páginas web estáticas, sino también de páginas dinámicas donde el contenido puede cambiar cada vez que se carga, dependiendo de la fecha, la hora, la identidad del usuario y otros factores.</p>
+        
+        <p>Después de ejecutar el código de archivo, PHP pasa los datos resultantes al servidor web de Apache para su envío al navegador. También puede almacenar estos nuevos datos en MySQL. Por supuesto, todas estas operaciones están habilitadas por el sistema operativo Linux que se ejecuta en la base de la pila.</p>
+        
+        <p>LAMP puede ayudarle a reducir el tiempo de desarrollo. Como LAMP es una pila de código abierto que ha estado disponible durante más de una década, existe actualmente un importante ecosistema LAMP. Puede basarse en lo que otras personas han hecho en el pasado y personalizarlo según sus necesidades. Trabaje en un módulo Apache que le facilite el 80 % del camino, personalice el último 20 % y ahorre un tiempo considerable como resultado.</p>
+        <img src="LAMPIO.jpg" alt="Imagen relacionada con la pila LAMP">
+        
+        <div class="btn-container">
+            <a href="LAMPIO.jpg" class="btn">Volver al Menú Principal</a>
+            <a href="PILA LAMP.HTML" class="btn">Página Anterior</a>
+        </div>
+    </div>
+</body>
+</html>

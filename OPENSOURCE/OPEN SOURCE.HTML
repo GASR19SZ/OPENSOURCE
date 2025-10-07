@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            background-image: url('FONOPE.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center center;
+        }
+
+        .custom-fieldset {
+            border: 2px solid #808080;
+            background-color: rgba(242, 242, 242, 0.8);
+            border-radius: 10px;
+            padding: 20px;
+        }
+
+        .custom-fieldset legend {
+            background-color: #008000;
+            color: #fff;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        a {
+            display: block;
+            padding: 10px;
+            background-color: rgba(168, 164, 164, 0.338);
+            border-radius: 10px;
+            text-decoration: none;
+            color: hsl(216, 100%, 49%);
+            transition: all 0.3s ease;
+        }
+
+        a:hover {
+            background-color: green;
+            font-size: 25px;
+            color: rgb(255, 255, 255);
+        }
+
+        a:active {
+            background-color: rgba(0, 0, 255, 0.5);
+            transform: scale(1.2);
+        }
+
+        .container {
+            position: relative;
+            height: 100vh;
+            background-image: url('aliens.png');
+            background-size: 564px 516px;
+            background-repeat: no-repeat;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 20px;
+        }
+
+        h1 {
+            color: #080808;
+            text-align: center;
+            font-size: 120px;
+            margin-bottom: 20px;
+        }
+
+        ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        li {
+            margin: 10px;
+            text-align: center;
+        }
+
+        header {
+            margin-bottom: 20px;
+        }
+
+        .back-to-menu {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            z-index: 2;
+        }
+
+        .image-container {
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        img {
+            max-width: 80%;
+            transition: transform 0.3s ease;
+        }
+
+        .image-container:hover img {
+            transform: scale(1.1);
+        }
+    </style>
+    <title>Document</title>
+</head>
+<body>
+    <fieldset class="custom-fieldset">
+        <h1>Temas sobre Open Source</h1>
+        <ul>
+            <li>Definición de Open Source</li>
+            <li>Diferencia entre Open Source y Software libre</li>
+            <li>Características de Open Source</li>
+            <li>Ventajas de Open Source</li>
+            <li>Desventajas de Open Source</li>
+            <li>Ejemplos de programas open source más populares</li>
+        </ul>
+    </fieldset>
+    <nav>
+        <ul>
+            <li><a href="dfps.html">DEFINICION</a></li>
+            <li><a href="ddops.html">DIFERENCIA</a></li>
+            <li><a href="cops.html">CARACTERISTICAS</a></li>
+            <li><a href="vdops.html">VENTAJAS</a></li>
+            <li><a href="depsysll.html">DESVENTAJAS</a></li>
+            <li><a href="ejmops.html">EJEMPLOS</a></li>
+        </ul>
+    </nav>
+    <div class="image-container">
+        <fieldset class="custom-fieldset"> <img src="INICIO.jpg" alt="Descripción de la imagen"></fieldset>
+    </div>
+    <div class="back-to-menu">
+        <a href="INICIO.HTML">Regresar al Menú</a>
+    </div>
+</body>
+</html>
